@@ -47,3 +47,5 @@ FOSSerBadge.to_s.underscore #=> "fos_ser_badge"
 ```
 
 Hence we had to opt for `eager_load = true` in development. When we introduce another module like `FOSSerBadge` that does not follow the general Rails conventions, we will have to reload the *rails console* or restart the *rails server*.
+
+With the inclusion of the `spring` gem in Rails 4, `eager_load = false` does not seem to be useful anymore.
